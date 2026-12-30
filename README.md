@@ -4,6 +4,7 @@
 
 ## 开始学习
 
+- [AI_TUTOR_HANDOFF.md](AI_TUTOR_HANDOFF.md)：跨模型启动提示词、低成本教学、验收、切换与交接操作手册。
 - [PROGRESS.md](PROGRESS.md)：**唯一权威学习状态**，先读它。
 - [ROADMAP.md](ROADMAP.md)：16 周滚动路线，核心必修与扩展分开。
 - [AGENTS.md](AGENTS.md)：AI 导师、Codex 的协作与验收约定。
